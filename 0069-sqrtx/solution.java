@@ -1,0 +1,7 @@
+class Solution {
+    public int mySqrt(int x) {
+        double m=Math.sqrt(x);
+        int n=(int)m;
+        return n;
+    }
+}
