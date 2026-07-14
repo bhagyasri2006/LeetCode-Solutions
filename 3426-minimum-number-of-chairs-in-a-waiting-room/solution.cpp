@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int minimumChairs(string s) {
+        int maxi=0;
+        int cnt=0;
+        for(int i=0;i<s.length();i++){
+            if(s[i]=='E'){
+                cnt++;
+                maxi=max(cnt,maxi);
+            }
+            else{
+                cnt--;
+            }
+        }
+        return maxi;
+    }
+};
