@@ -1,7 +1,7 @@
 
 🚀 LeetCode Solutions
 
-A collection of my accepted LeetCode solutions in C++,java, automatically synced as I practice Data Structures & Algorithms.
+A collection of my accepted LeetCode solutions in C++ and Java, automatically synced as I practice Data Structures & Algorithms.
 
 🎯 Goals & Focus
 
@@ -23,10 +23,10 @@ A collection of my accepted LeetCode solutions in C++,java, automatically synced
 📁 Repository Structure
 
 Each folder is organized by problem number and title (for example, 0001-two-sum) and contains:
-• Solution file (.cpp): My accepted implementation along with runtime and memory performance stats.
+• Solution file (.cpp / .java): My accepted implementation along with runtime and memory performance stats.
 • README.md: The problem statement, examples, and constraints.
 
-🛠️ Language & Tools
+🛠️ Languages & Tools
 
-• Primary Language: C++ (STL)
+• Languages: C++ (STL), Java
 • Sync Workflow: Automated GitHub syncing for accepted submissions
