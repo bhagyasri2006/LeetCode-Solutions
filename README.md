@@ -57,6 +57,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0326-power-of-three](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -66,6 +67,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0326-power-of-three](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -79,6 +81,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
+| [0342-power-of-four](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
