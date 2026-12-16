@@ -38,6 +38,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | ------- | ------- |
 | [0078-subsets](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0875-koko-eating-bananas](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -93,4 +94,8 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0875-koko-eating-bananas](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 <!---LeetCode Topics End-->
