@@ -90,12 +90,22 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
+| [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
+| [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0875-koko-eating-bananas](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 <!---LeetCode Topics End-->
