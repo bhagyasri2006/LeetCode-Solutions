@@ -95,6 +95,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
+| [0409-longest-palindrome](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0409-longest-palindrome/) | Easy |
 | [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -103,9 +104,14 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0409-longest-palindrome](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0409-longest-palindrome/) | Easy |
 | [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0409-longest-palindrome](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0409-longest-palindrome/) | Easy |
 <!---LeetCode Topics End-->
