@@ -38,6 +38,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | ------- | ------- |
 | [0078-subsets](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0189-rotate-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Stack
@@ -57,6 +58,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0189-rotate-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
@@ -89,6 +91,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0344-reverse-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0763-partition-labels](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0763-partition-labels/) | Medium |
