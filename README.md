@@ -38,6 +38,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | ------- | ------- |
 | [0031-next-permutation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0031-next-permutation/) | Medium |
 | [0078-subsets](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -68,6 +69,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0509-fibonacci-number](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
