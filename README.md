@@ -41,6 +41,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/1287-element-appearing-more-than-25-in-sorted-array/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
