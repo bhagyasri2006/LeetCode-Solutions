@@ -36,6 +36,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0031-next-permutation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0031-next-permutation/) | Medium |
 | [0078-subsets](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
@@ -91,6 +92,7 @@ Each folder is organized by problem number and title (for example, 0001-two-sum)
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0031-next-permutation](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0031-next-permutation/) | Medium |
 | [0189-rotate-array](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0344-reverse-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0567-permutation-in-string](https://github.com/bhagyasri2006/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
